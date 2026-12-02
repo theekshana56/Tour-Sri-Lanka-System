@@ -1,5 +1,5 @@
 server:
-  port: 8080
+  port: ${PORT:8080}
 
 spring:
   profiles:
@@ -46,3 +46,6 @@ management:
     web:
       exposure:
         include: health,info
+  health:
+    mail:
+      enabled: false
